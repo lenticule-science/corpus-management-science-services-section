@@ -133,7 +133,7 @@ disciplines = ["physics", "computer-science"]
 
 ### The Four Modalities
 
-Based on **Proposing Relationing** (Section 2: "The Relational ∞-Topos Modality"):
+Based on **Proposing Relationing** (Section 2: "The Obsmetrologia"):
 
 #### 1. Differentiation
 **Tag:** `modality:differentiation`
@@ -204,7 +204,7 @@ rrpr_modalities = ["stabilization"]
 1. **Optional field**: Not all documents need modality tags (e.g., planning docs, bibliographies)
 2. **Multiple allowed**: A document can engage multiple modalities
 3. **Primary focus**: Tag modalities that are **substantively developed**, not just mentioned
-4. **RITM pattern**: Documents about the full cycle can tag all four
+4. **Obsmetrologia pattern**: Documents about the full cycle can tag all four
 
 ### Examples
 
@@ -220,7 +220,7 @@ rrpr_modalities = ["recognition", "relation"]
 topics = ["category-theory", "relationing"]
 ```
 
-**Full RITM exposition (all four):**
+**Full Obsmetrologia exposition (all four):**
 ```toml
 rrpr_modalities = ["differentiation", "recognition", "relation", "stabilization"]
 topics = ["relationing", "modality"]

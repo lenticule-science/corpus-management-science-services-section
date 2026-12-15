@@ -114,7 +114,7 @@ constructing-relational-infinity-topoi (CANONICAL - ∞-topos construction)
 - Stratified Directed ∞-Geometry (SD-sites, Reedy-like factorization)
 - SD-Constructible diagrams and Ambidexterity Law
 - Presheaf dynamics on directed sites
-- Internal reconstruction of RITM (Relational Infinity-Topos Modality)
+- Internal reconstruction of Obsmetrologia
 - Meta-level KZ-Comonad construction
 - Complete "Reflexive Infinity-Topos" theory
 
@@ -159,7 +159,7 @@ relational-infinity-topos-modality (RITM - consolidated from 3 papers)
 ```
 
 **Content Integration**:
-- Section 8: New "Topological Dynamics of RITM" section
+- Section 8: New "Topological Dynamics of Obsmetrologia" section
   - Four-phase cycle: Expression → Certification → Reflexion → Stabilization
   - Definition of Topological Dynamics
   - Proposition 8.1 on reflexive dynamics
@@ -167,7 +167,7 @@ relational-infinity-topos-modality (RITM - consolidated from 3 papers)
 - Section 9: Renumbered from Section 8 (Interpretation)
 
 **Novel Contributions Preserved**:
-- Complete RITM definition and axioms
+- Complete Obsmetrologia definition and axioms
 - Presheaf model construction
 - Internal recursion (RD/RT derivation)
 - Geometric reflection on smooth spaces
@@ -198,7 +198,7 @@ relational-infinity-topos-modality (RITM - consolidated from 3 papers)
 3. ✅ Converted all HTML artifacts → clean Markdown
 4. ✅ Deleted both original papers
 
-**Lineage Established**: PR → RITM → SDIG
+**Lineage Established**: PR → Obsmetrologia → SDIG
 
 **Novel Contributions Preserved**: Complete SDIG framework, Ambidextrous Invariance (hlim ≃ hcolim), Verdier duality, dynamic coherence, connection to Relationing theory
 
@@ -317,7 +317,7 @@ proposing-relationing (ROOT)
 **Total consolidation decisions**: 6
 - Decision 1: formal-axioms (renamed, PR lineage)
 - Decision 2: constructing-relational-infinity-topoi (extracted Part II)
-- Decision 3: RITM (3→1 consolidation)
+- Decision 3: Obsmetrologia (3→1 consolidation)
 - Decision 4: SDIG (2→1 geometry synthesis)
 - Decision 5: Foundations lineage (3 papers with PR lineage)
 - Decision 6: Explorations (2 papers, no lineage, independent)
@@ -332,4 +332,4 @@ proposing-relationing (ROOT)
 - Canonical papers with PR lineage: 2 (formal-axioms-of-relationing, constructing-relational-infinity-topoi)
 - Papers pending: 9
 
-**Next**: Evaluate remaining papers (RITM consolidation, stratified geometry merge, etc.)
+**Next**: Evaluate remaining papers (Obsmetrologia consolidation, stratified geometry merge, etc.)
