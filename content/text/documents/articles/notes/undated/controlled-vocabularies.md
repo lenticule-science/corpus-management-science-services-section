@@ -23,8 +23,10 @@ Topics are **specific subjects** addressed in documents. They are granular and d
 
 ### Canonical Topics
 
-**Current corpus usage** (extracted 2025-11-09): 12 unique topics in potential use.  
-**Anticipated additions**: 5 topics marked (anticipated) for future corpus development.
+**Current corpus usage** (extracted 2025-11-09):
+12 unique topics in potential use.
+**Anticipated additions**:
+5 topics marked (anticipated) for future corpus development.
 
 #### Relationing Theory
 - `relationing` - Core relationing framework and philosophy
@@ -81,8 +83,10 @@ Disciplines are **broad academic fields**. They classify the document's primary 
 
 ### Canonical Disciplines
 
-**Current corpus usage** (extracted 2025-11-09): 2 unique disciplines in active use.  
-**Anticipated additions**: 4 disciplines marked (anticipated) for future corpus development.
+**Current corpus usage** (extracted 2025-11-09):
+2 unique disciplines in active use.
+**Anticipated additions**:
+4 disciplines marked (anticipated) for future corpus development.
 
 - `mathematics` - Mathematical research and formalism
 - `philosophy` - Philosophical inquiry and conceptual analysis
