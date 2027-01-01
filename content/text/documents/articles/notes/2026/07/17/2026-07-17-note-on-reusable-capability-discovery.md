@@ -1,0 +1,15 @@
+---
+title: Note on Reusable Capability Discovery
+description: "Defines corpus discovery of existing structures and operations not yet presented through a reusable service."
+date-created: 2026-07-17
+date-modified: 2027-01-01
+keywords: [corpus management, capability discovery, reuse, service ownership, retrieval]
+---
+
+The Group's July 17 assignment separates discovery of prior work from establishment of a new enterprise or implementation. Corpus management locates existing structures, functions and resources that another team could reuse. Its result is a usable description of existing capability, its source and access conditions, not a newly advertised service or a second implementation. The enterprise that decides how to offer a resource is a separate receiver.
+
+Within an authorized corpus, a discovery operation receives the search domain, relevant concept or operation signature, a current service catalog and a receiving question. A deterministic index can enumerate addresses, parse structures, declarations and signatures, match identifiers, and resolve existing dependencies; use source-specific parsing when the information is available in structured form. A name match is a candidate, not evidence of the required behavior. Examine the actual definition and consumer or test evidence before accepting a candidate. Use the authorized corpus management and inference providers for their respective operations rather than creating another search system to avoid using them.
+
+For each recovered capability identify the owning resource, a usable address, its actual input/output contract or other defining content, available implementation or specification, conditions for reuse, and whether an existing service in the stated catalog already offers it. If two candidates share a name but differ in their contracts, they are not duplicates merely because of that name. Coverage is the authorized snapshot actually examined, not a claim to have searched all possible files or all private material. Unreadable inputs, unresolved addresses and uncertain catalog matches remain explicit gaps. A read-only discovery leaves customer files unchanged.
+
+A useful output is one coherent package of the actual existing structures and operations relevant to the receiving question, with direct source addresses and a concrete way to use them. The separately held prior-research contract in this section's service data describes bounded candidate recovery from explicitly authorized roots and an optional projection of an already recovered result. A cached projection is reusable only under that result's applicable source and scope conditions. The reported July trial found a working project-corpus test suite, but a temporary keyword sweep did not implement the general discovery service. The present source tree supplies a project-corpus work definition and prior-research contract data; this note specifies the discovery requirement, not a claim that a current executable engine has completed a whole-estate sweep.
